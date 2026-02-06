@@ -33,7 +33,7 @@ Este repositório contém o projeto final do módulo C1 da capacitação em Sist
 2. Abra o arquivo '/Simulacao/semaforo.sim1'.
 3. Clique com o botão direito no microcontrolador ATmega328P > **Load Firmware**.
 4. Selecione o arquivo '/Simulacao/Semaforo_projeto.hex'.
-5. Pressione o botão **Power Circuit** (vermelho) no topo da tela.
+5. Pressione o botão **Start Simulation** (vermelho) no topo da tela.
 
 ## Compilação (Opcional)
 
